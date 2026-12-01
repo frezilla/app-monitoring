@@ -14,12 +14,12 @@ import org.apache.commons.validator.routines.EmailValidator;
 @Access(AccessType.PROPERTY)
 public class User {
     
-    private final static LocalDate FINAL_DATE = LocalDate.of(3000, 12, 31);
-    private final static LocalDate INIT_DATE = LocalDate.of(1900, 1, 1);
+    public final static LocalDate FINAL_DATE = LocalDate.of(3000, 12, 31);
+    public final static LocalDate INIT_DATE = LocalDate.of(1900, 1, 1);
 
 
     private Integer id;
-    private LocalDate lastLoginDate = INIT_DATE;
+    private LocalDate lastLoginDate;
     private String login;
     private String email;
     private LocalDate validFromDate = INIT_DATE;
